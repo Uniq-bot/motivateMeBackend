@@ -18,5 +18,5 @@ connectDB()
 app.use('/api/auth', authRoutes)
 app.use('/api/post', postroutes)
 app.listen(process.env.PORT, ()=>{
-    return console.log('listening to port', process.env.PORT)
+    // Server is listening
 })

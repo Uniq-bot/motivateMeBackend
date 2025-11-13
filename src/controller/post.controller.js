@@ -19,7 +19,6 @@ export const createPost = async (req, res) => {
       post: newPost,
     });
   } catch (error) {
-    console.log("Cannot create error because: ", error);
     res.status(400).json({
       success: false,
       message: "Post was not created because of error",
@@ -118,7 +117,6 @@ export const fetchPosts = async (req, res) => {
       posts,
     });
   } catch (error) {
-    console.log("Error fetching posts:", error);
     res.status(500).json({ message: "Server error while fetching posts" });
   }
 };
